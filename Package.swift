@@ -3,11 +3,11 @@ import PackageDescription
 
 var targets: [Target] = [
     // Saf hesaplama: platformdan bağımsız, test edilebilir.
-    .target(name: "PilCore"),
-    .testTarget(name: "PilCoreTests", dependencies: ["PilCore"]),
+    .target(name: "BatteryCore"),
+    .testTarget(name: "BatteryCoreTests", dependencies: ["BatteryCore"]),
 ]
 #if os(macOS)
-targets.append(.executableTarget(name: "PilBar", dependencies: ["PilCore"]))
+targets.append(.executableTarget(name: "BatteryBar", dependencies: ["BatteryCore"]))
 #endif
 
-let package = Package(name: "PilBar", platforms: [.macOS(.v13)], targets: targets)
+let package = Package(name: "BatteryBar", platforms: [.macOS(.v13)], targets: targets)

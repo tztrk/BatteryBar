@@ -1,5 +1,5 @@
 import AppKit
-import PilCore
+import BatteryCore
 
 /// Listeden uygulamalara ve tarayıcı sekmelerine geçiş.
 @MainActor
@@ -105,12 +105,12 @@ enum AppNavigator {
         let result = NSAppleScript(source: source)?.executeAndReturnError(&error)
         guard let error else { return result }
 
-        NSLog("PilBar: AppleScript hatası: \(error)")
+        NSLog("BatteryBar: AppleScript hatası: \(error)")
         let alert = NSAlert()
         alert.messageText = "\(app.localizedName ?? "Tarayıcı") sekmelerine ulaşılamadı"
         let notPermitted = (error[NSAppleScript.errorNumber] as? Int) == -1743
         alert.informativeText = notPermitted
-            ? "Sistem Ayarları → Gizlilik ve Güvenlik → Otomasyon bölümünde PilBar'a izin ver."
+            ? "Sistem Ayarları → Gizlilik ve Güvenlik → Otomasyon bölümünde BatteryBar'a izin ver."
             : (error[NSAppleScript.errorMessage] as? String) ?? "Bilinmeyen hata."
         alert.runModal()
         return nil

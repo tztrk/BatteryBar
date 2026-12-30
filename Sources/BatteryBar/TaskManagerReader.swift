@@ -1,6 +1,6 @@
 import ApplicationServices
 import Foundation
-import PilCore
+import BatteryCore
 
 /// Chromium tabanlı bir tarayıcının Görev Yöneticisi penceresini Erişilebilirlik API'siyle okur.
 /// Çağrılar karşı uygulamayı beklediği için ana iş parçacığında kullanılmamalı.

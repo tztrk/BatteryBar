@@ -3,7 +3,7 @@ import Foundation
 /// Mac'in şarjdan çıkarılmasından tekrar takılmasına kadar geçen dönem.
 public struct BatterySession {
     public let startedAt: Date
-    /// `false`: PilBar açıldığında Mac zaten pildeydi, öncesi bilinmiyor.
+    /// `false`: BatteryBar açıldığında Mac zaten pildeydi, öncesi bilinmiyor.
     public let startedByUnplugging: Bool
     public let startPercent: Int?
     public fileprivate(set) var endedAt: Date?

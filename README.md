@@ -1,4 +1,4 @@
-# PilBar
+# BatteryBar
 
 Hangi uygulamanın o anda ne kadar pil harcadığını gösteren macOS menü çubuğu uygulaması.
 macOS 13 veya üstü gerekir. Root yetkisi istemez.
@@ -11,7 +11,7 @@ Xcode ya da Command Line Tools (`xcode-select --install`) kurulu olmalı.
 bash build.sh --install
 ```
 
-Yalnızca derlemek için `bash build.sh`; sonuç `dist/PilBar.app` olur.
+Yalnızca derlemek için `bash build.sh`; sonuç `dist/BatteryBar.app` olur.
 
 ## Sayılar nereden geliyor?
 
@@ -29,7 +29,7 @@ Intel Mac'lerde enerji sayacı yoktur; uygulama değerleri CPU süresinden kaba 
 - **Son 30 sn:** son aralığın ortalaması. Ekran yalnızca aralık dolunca (ve panel açılınca) yenilenir.
   Aralık ve listelenen uygulama sayısı Ayarlar menüsünden değişir.
 - **Şarjdan çıkalı:** fiş çekildiğinden beri harcanan toplam enerji. Şarja takılınca son dönem ekranda
-  kalır, yeniden çıkarılınca sıfırlanır. PilBar kapalıyken harcanan enerji sayılmaz; uygulama kapanırsa
+  kalır, yeniden çıkarılınca sıfırlanır. BatteryBar kapalıyken harcanan enerji sayılmaz; uygulama kapanırsa
   dönem baştan başlar.
 
 ## Alt döküm ve sağ tık
@@ -39,7 +39,7 @@ Sağ tık menüsünde "Uygulamaya git", Safari ve Chromium tabanlı tarayıcıla
 
 ### Sekme adları (Chrome, Edge, Brave, Vivaldi)
 
-Tarayıcılar hangi sürecin hangi sekme olduğunu bildirmez. PilBar bunu tarayıcının kendi Görev Yöneticisi
+Tarayıcılar hangi sürecin hangi sekme olduğunu bildirmez. BatteryBar bunu tarayıcının kendi Görev Yöneticisi
 penceresinden okur: tarayıcının alt dökümündeki "Sekme adlarını göster…" bağlantısı izni ister ve pencereyi açar.
 
 - Pencere açık kalmalı ve İşlem kimliği sütunu görünmeli; kapanınca adların yerine PID görünür.

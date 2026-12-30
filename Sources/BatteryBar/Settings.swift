@@ -53,7 +53,7 @@ enum LoginItem {
                 try SMAppService.mainApp.unregister()
             }
         } catch {
-            NSLog("PilBar: oturum açılışı ayarı değiştirilemedi: \(error)")
+            NSLog("BatteryBar: oturum açılışı ayarı değiştirilemedi: \(error)")
         }
     }
 }

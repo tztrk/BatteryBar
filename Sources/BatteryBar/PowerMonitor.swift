@@ -1,7 +1,7 @@
 import AppKit
 import Combine
 import IOKit.ps
-import PilCore
+import BatteryCore
 
 @MainActor
 final class PowerMonitor: NSObject, ObservableObject {
@@ -84,7 +84,7 @@ final class PowerMonitor: NSObject, ObservableObject {
 }
 
 private extension Notification.Name {
-    static let powerSourceChanged = Notification.Name("PilBarPowerSourceChanged")
+    static let powerSourceChanged = Notification.Name("BatteryBarPowerSourceChanged")
 }
 
 /// Uygulama adları ve simgeleri; diske her ölçümde gitmemek için saklanır.

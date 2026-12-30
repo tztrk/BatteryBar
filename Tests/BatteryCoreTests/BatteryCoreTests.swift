@@ -1,7 +1,7 @@
 import XCTest
-@testable import PilCore
+@testable import BatteryCore
 
-final class PilCoreTests: XCTestCase {
+final class BatteryCoreTests: XCTestCase {
     let chrome = AppIdentity(executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
     let node = AppIdentity(executablePath: "/usr/local/bin/node")
 

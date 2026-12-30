@@ -1,5 +1,5 @@
 import AppKit
-import PilCore
+import BatteryCore
 import SwiftUI
 
 /// Panelin boyutu yalnızca ayarlara bağlıdır; uygulama adı ya da sayısı onu değiştirmez.
@@ -83,7 +83,7 @@ private struct PanelContent {
             status = "Son pil kullanımı: \(start) – \(Format.clock(end))"
         } else {
             let minutes = max(0, Int(Date().timeIntervalSince(session.startedAt) / 60))
-            let origin = session.startedByUnplugging ? "Şarjdan çıkış" : "PilBar açılışı"
+            let origin = session.startedByUnplugging ? "Şarjdan çıkış" : "BatteryBar açılışı"
             status = "\(origin): \(start) · \(Format.duration(minutes: minutes))"
         }
     }

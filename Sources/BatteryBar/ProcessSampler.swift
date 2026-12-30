@@ -1,6 +1,6 @@
 import Darwin
 import Foundation
-import PilCore
+import BatteryCore
 
 /// Kullanıcının süreçlerinin çekirdekteki enerji sayaçlarını okur. Root gerektirmez;
 /// başka kullanıcılara (root dâhil) ait süreçler okunamaz ve atlanır.

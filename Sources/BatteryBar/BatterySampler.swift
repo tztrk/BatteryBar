@@ -1,6 +1,6 @@
 import Foundation
 import IOKit
-import PilCore
+import BatteryCore
 
 enum BatterySampler {
     /// Pili olmayan Mac'lerde `nil` döner.

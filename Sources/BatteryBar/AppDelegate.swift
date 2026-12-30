@@ -1,10 +1,10 @@
 import AppKit
 import Combine
-import PilCore
+import BatteryCore
 import SwiftUI
 
 @main
-enum PilBarMain {
+enum BatteryBarMain {
     // NSApplication delegate'i zayıf tutar; burada yaşatılmalı.
     @MainActor private static let delegate = AppDelegate()
 
@@ -72,7 +72,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
     }
 
-    /// PilBar çalışırken yeniden açılırsa paneli göster; simge çentiğin arkasında kalsa da ulaşılabilsin.
+    /// BatteryBar çalışırken yeniden açılırsa paneli göster; simge çentiğin arkasında kalsa da ulaşılabilsin.
     func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
         if !popover.isShown { togglePopover() }
         return false

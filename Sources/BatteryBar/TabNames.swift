@@ -1,7 +1,7 @@
 import AppKit
 import ApplicationServices
 import Combine
-import PilCore
+import BatteryCore
 
 /// Tarayıcı süreçlerinin sekme adları. Yalnızca kullanıcı açarsa ve panel görünürken okunur.
 @MainActor
